@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Responsive HTML website homepage">
+    <meta name="keywords" content="HTML, CSS, Responsive Website">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Homepage</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#222;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            margin-top:15px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:#00bcd4;
+        }
+
+        .hero{
+            padding:80px 20px;
+            text-align:center;
+            background:white;
+        }
+
+        .hero h2{
+            font-size:40px;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            max-width:700px;
+            margin:auto;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:25px;
+            padding:12px 25px;
+            background:#00bcd4;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        .features{
+            display:flex;
+            gap:20px;
+            padding:40px;
+            flex-wrap:wrap;
+            justify-content:center;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            width:300px;
+            border-radius:10px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+
+        @media(max-width:768px){
+
+            .hero h2{
+                font-size:28px;
+            }
+
+            nav a{
+                display:block;
+                margin:10px 0;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>My Portfolio Website</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="articles.html">Articles</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <h2>Welcome to My Website</h2>
+
+            <p>
+                This is a responsive multi-page website built using
+                semantic HTML and internal CSS.
+            </p>
+
+            <a href="projects.html" class="btn">
+                View Projects
+            </a>
+
+        </section>
+
+        <section class="features">
+
+            <div class="card">
+                <h3>Frontend Development</h3>
+
+                <p>
+                    Building responsive and modern websites
+                    using HTML, CSS, and JavaScript.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Responsive Design</h3>
+
+                <p>
+                    Creating layouts that work perfectly
+                    on desktop, tablet, and mobile devices.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>SEO Friendly</h3>
+
+                <p>
+                    Structuring websites semantically
+                    for better SEO and accessibility.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Website</p>
+    </footer>
+
+</body>
+</html>

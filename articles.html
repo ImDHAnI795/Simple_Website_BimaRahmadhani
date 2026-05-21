@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Articles page">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Articles</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        header{
+            background:#222;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            margin:0 15px;
+            text-decoration:none;
+        }
+
+        .articles{
+            padding:40px;
+            display:flex;
+            flex-direction:column;
+            gap:20px;
+        }
+
+        article{
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Articles</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="articles.html">Articles</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+    <main class="articles">
+
+        <article>
+            <h2>Learning HTML</h2>
+            <p>HTML is the foundation of web development.</p>
+        </article>
+
+        <article>
+            <h2>Responsive Design</h2>
+            <p>Responsive websites adapt to all devices.</p>
+        </article>
+
+        <article>
+            <h2>Frontend Developer</h2>
+            <p>Frontend developers create user interfaces.</p>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Website</p>
+    </footer>
+
+</body>
+</html>
